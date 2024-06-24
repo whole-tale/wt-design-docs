@@ -6,11 +6,12 @@
 Whole Tale
 ===========
 
+.. admonition:: Important 
+
+   Whole Tale production service operations will end on Sept 1, 2024. :ref:`Learn more <sunset>`. 
+
 **A platform for publishing transparent and reproducible computational research**
 
-.. admonition:: Announcement 
-
-   Whole Tale 1.2 released! See :ref:`what's new <features>`.
 
 Whole Tale is an open-source platform designed to simplify the process of creating, 
 publishing, and verifying computational research artifacts. Use Whole Tale to:
